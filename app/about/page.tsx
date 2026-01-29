@@ -83,11 +83,11 @@ export default function AboutPage() {
 
     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
       {[
-        { name: "Batching Plants", quantity: "6 nos" },
+        { name: "Batching Plants", quantity: "6" },
         { name: "Concrete Pump", quantity: "2" },
         { name: "Roof Farmwork", quantity: "100K+ sft" },
         { name: "Tower Cranes", quantity: "3" },
-        { name: "Trucks & Earth Moving Equipments", quantity: "10 nos" },
+        { name: "Trucks & Earth Moving Equipments", quantity: "10" },
         { name: "Power Generators", quantity: "8" },
       ].map((machine) => (
         <div
