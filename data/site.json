@@ -1,0 +1,176 @@
+{
+  "company": {
+    "name": "Kraftcon",
+    "tagline": "Crafting Strong Foundations for the Future",
+    "industry": "Industrial Construction",
+    "website": "www.kraftcon.com.pk"
+  },
+  "contact": {
+    "address": "101-Muzamil Town, 19km Off Multan Road, Lahore",
+    "phone": "042-35971581-2",
+    "email": "info@kraftcon.com.pk"
+  },
+  "navigation": [
+    { "label": "Home", "href": "/" },
+    { "label": "Services", "href": "/services" },
+    { "label": "About Us", "href": "/about" },
+    { "label": "Projects", "href": "/projects" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "hero": {
+    "headline": "Crafting Strong Foundations for the Future",
+    "subheadline": "At Kraftcon, we're not just constructing buildings — we're crafting legacies. For over six decades, we have delivered robust, long-lasting infrastructure that powers industries, grows businesses, and creates communities.",
+    "cta": {
+      "text": "Request a Consultation",
+      "href": "/contact"
+    }
+  },
+  "about": {
+    "title": "About Kraftcon",
+    "description": "Kraftcon is a full-service construction and infrastructure development company with expertise across industrial, commercial, and residential sectors. With a skilled workforce and modern construction techniques, we deliver projects that meet the highest standards of safety, durability, and efficiency.",
+    "fullDescription": "Kraftcon is a full-service construction and infrastructure development company with expertise across industrial, commercial, and residential sectors. With a skilled workforce, modern construction techniques, and strong project management systems, we deliver projects that meet the highest standards of safety, durability, and efficiency. We believe every project is a responsibility — to our clients, to the community, and to future generations.",
+    "legacy": "With more than 60 years of experience, Kraftcon has completed hundreds of projects across multiple industries. Our long-standing client relationships are proof of our commitment to consistent quality and dependable delivery."
+  },
+  "values": [
+    {
+      "title": "Integrity",
+      "description": "Honest and transparent business practices"
+    },
+    {
+      "title": "Quality",
+      "description": "No compromise on construction standards"
+    },
+    {
+      "title": "Safety",
+      "description": "People come before projects"
+    },
+    {
+      "title": "Innovation",
+      "description": "Continuous improvement and modern techniques"
+    },
+    {
+      "title": "Sustainability",
+      "description": "Responsible construction for future generations"
+    }
+  ],
+  "whatSetsUsApart": [
+    "Proven engineering expertise",
+    "Strong safety culture",
+    "Fast-track construction capabilities",
+    "Transparent communication",
+    "Long-term client partnerships"
+  ],
+  "services": [
+    {
+      "id": "industrial-facilities",
+      "title": "Industrial Facilities",
+      "description": "We design and construct modern industrial facilities that support efficient production, logistics, and expansion. Our solutions are tailored to meet regulatory, operational, and safety requirements.",
+      "icon": "factory",
+      "includes": [
+        "Factories and manufacturing plants",
+        "Warehouses and logistics centers",
+        "Utility buildings",
+        "Process and production halls"
+      ]
+    },
+    {
+      "id": "auxiliary-buildings",
+      "title": "Auxiliary Buildings",
+      "description": "We provide essential support infrastructure that enhances operational performance and employee comfort.",
+      "icon": "building",
+      "includes": [
+        "Admin blocks",
+        "Cafeterias and staff facilities",
+        "Maintenance workshops",
+        "Power and utility rooms"
+      ]
+    },
+    {
+      "id": "commercial-projects",
+      "title": "Commercial Projects",
+      "description": "Our commercial construction services focus on smart design, durability, and functional layouts.",
+      "icon": "briefcase",
+      "includes": [
+        "Office buildings",
+        "Retail complexes",
+        "Business centers",
+        "Showrooms"
+      ]
+    },
+    {
+      "id": "residential-units",
+      "title": "Residential Units",
+      "description": "We develop safe, comfortable, and modern residential spaces designed for long-term living.",
+      "icon": "home",
+      "includes": [
+        "Apartment buildings",
+        "Housing societies",
+        "Staff housing units",
+        "Mixed-use developments"
+      ]
+    }
+  ],
+  "industries": [
+    { "name": "SAPPHIRE GROUP" },
+    { "name": "INTERLOOP PRIVATE LIMITED" },
+    { "name": "KOHINOOR TEXTILE MILLS" },
+    { "name": "INDUS HOME LIMITED" },
+    { "name": "STYLE TEXTILE MILLS" },
+    { "name": "MEHMOOD GROUP" },
+    { "name": "ASIA FEEDS LIMITED" },
+    { "name": "MASOOD ROOMI GROUP" },
+    { "name": "AZGARD - NINE LIMITED" }
+  ],
+  "strengths": [
+    {
+      "title": "60+ Years of Experience",
+      "description": "Decades of expertise delivering industrial and commercial construction projects."
+    },
+    {
+      "title": "Fast-Track Project Delivery",
+      "description": "Efficient scheduling and resource management to meet tight deadlines."
+    },
+    {
+      "title": "Strong Safety Standards",
+      "description": "Comprehensive safety protocols ensuring zero-incident project delivery."
+    },
+    {
+      "title": "Trusted by Leading Industries",
+      "description": "Long-term partnerships with Pakistan's top industrial groups."
+    }
+  ],
+  "approach": [
+    {
+      "step": "01",
+      "title": "Planning & Design",
+      "description": "We begin with detailed feasibility studies, site assessments, and design coordination to ensure optimized layouts and cost-effective solutions."
+    },
+    {
+      "step": "02",
+      "title": "Engineering Excellence",
+      "description": "Our engineering teams apply modern construction technologies and proven methodologies to deliver structurally sound and compliant projects."
+    },
+    {
+      "step": "03",
+      "title": "Fast-Track Execution",
+      "description": "With efficient scheduling and resource management, we complete projects within committed timelines without compromising quality."
+    },
+    {
+      "step": "04",
+      "title": "Quality & Safety",
+      "description": "We adhere to strict quality control and safety standards at every stage of construction."
+    }
+  ],
+  "clientTrust": {
+    "title": "Client Trust",
+    "description": "Long-term partnerships measure our success and repeat clients who rely on Kraftcon for consistent quality and dependable delivery."
+  },
+  "cta": {
+    "title": "Ready to build with confidence?",
+    "description": "Partner with Kraftcon for reliable and future-ready construction solutions.",
+    "buttonText": "Contact Our Team",
+    "buttonHref": "/contact",
+    "secondaryButtonText": "Download Company Profile",
+    "secondaryButtonHref": "#"
+  }
+}

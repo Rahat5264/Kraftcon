@@ -1,0 +1,54 @@
+{
+  "hero": {
+    "src": "/images/hero-construction.jpg",
+    "alt": "Industrial construction site with steel structures"
+  },
+  "about": {
+    "src": "/images/about-team.jpg",
+    "alt": "Kraftcon construction team at work"
+  },
+  "services": {
+    "civil": {
+      "src": "/images/service-civil.jpg",
+      "alt": "Civil construction foundation work"
+    },
+    "steel": {
+      "src": "/images/service-steel.jpg",
+      "alt": "Steel fabrication and erection"
+    },
+    "mechanical": {
+      "src": "/images/service-mechanical.jpg",
+      "alt": "Mechanical equipment installation"
+    },
+    "management": {
+      "src": "/images/service-management.jpg",
+      "alt": "Project management team reviewing plans"
+    }
+  },
+  "projects": {
+    "cement-plant-expansion": {
+      "src": "/images/project-cement.jpg",
+      "alt": "Cement plant expansion project"
+    },
+    "power-plant-construction": {
+      "src": "/images/project-power.jpg",
+      "alt": "Power plant construction"
+    },
+    "sugar-mill-modernization": {
+      "src": "/images/project-sugar.jpg",
+      "alt": "Sugar mill modernization"
+    },
+    "textile-factory": {
+      "src": "/images/project-textile.jpg",
+      "alt": "Textile manufacturing facility"
+    },
+    "chemical-plant": {
+      "src": "/images/project-chemical.jpg",
+      "alt": "Chemical processing plant"
+    },
+    "warehouse-complex": {
+      "src": "/images/project-warehouse.jpg",
+      "alt": "Industrial warehouse complex"
+    }
+  }
+}
