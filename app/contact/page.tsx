@@ -70,7 +70,7 @@ export default function ContactPage() {
     </div>
   </div>
 </section>
-
+    
 
       {/* Contact Form Section */}
 <section className="py-16 bg-background">
@@ -80,7 +80,7 @@ export default function ContactPage() {
       {/* LEFT: IMAGE WITH OVERLAY TEXT */}
       <div className="relative rounded-xl overflow-hidden shadow-lg">
         <img
-          src="https://fqc.edraaksystems.com/wp-content/uploads/2026/01/2-300x201.jpg"
+          src="https://fqc.edraaksystems.com/wp-content/uploads/2026/01/2.jpg"
           alt="Kraftcon Office"
           className="w-full h-full object-cover min-h-[480px]"
         />

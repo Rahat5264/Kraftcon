@@ -11,62 +11,62 @@ export const metadata: Metadata = {
 const projects = [
   {
     name: "SAPPHIRE FINISHING MILLS LIMITED",
-    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/3-300x169.jpg",
+    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/3.jpg",
     units: ["Apparel Unit", "Workwear Unit", "Dyeing & Finishing"],
   },
   {
     name: "STYLE TEXTILE MILLS LIMITED",
-    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/5-300x169.jpg",
+    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/5.jpg",
     units: ["Style Apparel Park", "Style (Unit #5)"]
   },
   {
     name: "SAPPHIRE FIBRES LIMITED",
-    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/7-300x229.png",
+    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/7.png",
     units: ["Neela Blue by SFL", "SFL (Unit #3)", "Reliance Cotton"]
   },
   {
     name: "SAPPHIRE TEXTILE MILLS",
-    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/9-300x189.png",
+    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/9.png",
     units: ["STML (Unit - 5)", "STML (Unit - 8)", "STML (Unit - 9)"]
   },
   {
     name: "INDUS HOME LIMITED",
-    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/11-300x169.jpg",
+    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/11.jpg",
     units: ["Complete Terry Unit & Allied Buildings", ]
   },
   {
     name: "KOHINOOR TEXTILE MILLS",
-    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/13-300x225.jpg",
+    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/13.jpg",
     units: ["Spinning Unit Extension Gujjar Khan", ]
   },
   {
     name: "INDUS DYEING, MUZAFFARGARH",
-    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/16-300x163.png",
+    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/16.png",
     units: ["Indus Dyeing (Unit-1)", "Indus Dyeing (Unit-2)", "Sunrays Textile Mills"]
   },
   {
     name: "AZGARD-9 LIMITED",
-    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/18-300x225.jpg",
+    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/18.jpg",
     units: ["Biomass Power Plant"]
   },
   {
     name: "SAPPHIRE DAIRIES (PVT) LTD",
-    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/20-300x225.jpg",
+    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/20.jpg",
     units: ["Milk Processing Unit", "Milking Parlour Shed", "Cow Barns & Allied Facilities"]
   },
   {
     name: "ASIA POULTRY FEEDS",
-    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/22-300x169.jpg",
+    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/22.jpg",
     units: ["Food Processing Unit", "Feed Mill & RCC Silos", "Breeder Farms", "Hatchery Unit"]
   },
   {
     name: "MASOOD ROOMI GROUP",
-    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/24-300x225.jpg",
+    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/24.jpg",
     units: ["Head Office, Multan", "ETP for Terry Unit", "Roomi Fabrics, Multan"]
   },
   {
     name: "MEHMOOD GROUP",
-    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/26-300x191.jpg",
+    image: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/26.jpg",
     units: ["MG Apparel, Multan", "MTM (Unit-2), Muzaffargarh", "MSM (Unit-1), Kabirwala"]
   },
 ]
@@ -99,7 +99,7 @@ export default function ProjectsPage() {
       {[
         {
           name: "Sapphire Group",
-          logo: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/10-150x104.jpg",
+          logo: "https://fqc.edraaksystems.com/wp-content/uploads/2026/01/10.jpg",
         },
         {
           name: "Interloop Limited",
