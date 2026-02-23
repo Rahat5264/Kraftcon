@@ -30,7 +30,7 @@ const Optima = localFont({
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Kraftcon | Industrial Construction Excellence',
+  title: 'Kraftcon | Industrial & Commercial Construction Excellence',
   description: 'Pakistan\'s trusted partner for industrial construction, delivering precision engineering and reliable infrastructure solutions.',
   keywords: ['industrial construction', 'construction company', 'Pakistan', 'civil engineering', 'steel fabrication'],
     generator: 'v0.app'
