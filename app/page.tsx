@@ -19,7 +19,7 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="relative min-h-[600px] md:min-h-[700px]">
         <Image
-          src="/images/hero-construction.jpg"
+          src="https://fqc.edraaksystems.com/wp-content/uploads/2026/03/P6050325-scaled.jpg"
           alt="Industrial construction site"
           fill
           className="object-cover"
